@@ -1,0 +1,6 @@
+{
+  "versao": "1.0.17",
+  "codigo": 17,
+  "apk": "https://github.com/MRgithubprojects/EstoqueFacil-atualizacoes/raw/main/EstoqueFacil.apk",
+  "notas": "Busca do codigo de barras tambem no Menor Preco (Governo do PR) e UPCitemdb, com preco das notas e NCM"
+}

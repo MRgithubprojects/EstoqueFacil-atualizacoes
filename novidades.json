@@ -1,0 +1,28 @@
+{
+  "emBreve": [
+    { "t": "Dados na nuvem", "d": "Entrar com a conta Google e guardar produtos, vendas e estoque no Firebase. Funciona sem internet e envia quando a conexão voltar.", "s": "fazendo" },
+    { "t": "Vários celulares na mesma loja", "d": "Vendeu num aparelho, o estoque baixa nos outros na hora.", "s": "fazendo" },
+    { "t": "Licença", "d": "7 dias grátis para testar; depois, mensalidade por loja.", "s": "fazendo" },
+    { "t": "Relatórios", "d": "Vendas e lucro por dia, semana e mês; produtos parados.", "s": "planejado" },
+    { "t": "Fornecedores e pedidos de compra", "d": "Cadastro de fornecedores e lista do que repor.", "s": "ideia" },
+    { "t": "Etiquetas e cupom", "d": "Imprimir etiqueta de preço com código de barras e o comprovante da venda.", "s": "ideia" }
+  ],
+  "versoes": [
+    { "v": "1.0.17", "itens": ["Busca do código de barras em mais bases ao mesmo tempo: Menor Preço (Governo do Paraná, notas fiscais), Open Food Facts, Cosmos e UPCitemdb", "Mostra o preço médio das notas fiscais e o NCM do produto", "Diz em quais outras bases o produto também apareceu"] },
+    { "v": "1.0.16", "itens": ["Botão \"Tirar foto\" abre a câmera do celular de verdade (antes abria a galeria em alguns aparelhos)"] },
+    { "v": "1.0.15", "itens": ["Até 3 avisos de validade por produto (ex.: 15, 7 e 3 dias antes), com atalhos prontos ou números seus", "Notificação no celular em cada aviso, às 8h, mesmo com o app fechado e sem internet", "Tocar na notificação abre as validades; botão \"Testar notificação\" em Mais", "Planilha: coluna \"aviso validade\" aceita 15 7 3"] },
+    { "v": "1.0.14", "itens": ["Aviso de validade da loja com 90, 60, 30, 15, 7 ou 3 dias, ou um número seu", "Cada produto pode ter o próprio aviso de validade", "Coluna \"aviso validade\" na planilha"] },
+    { "v": "1.0.13", "itens": ["Classificação mercadológica com até 4 níveis: Departamento, Seção, Grupo e Subgrupo", "Planilha com as colunas departamento, secao, grupo e subgrupo", "Tocar na foto do cadastro abre a câmera"] },
+    { "v": "1.0.12", "itens": ["Foto do produto: vem sozinha da internet pelo código de barras, ou tire com a câmera ou escolha da galeria", "Foto aparece na lista, na venda e no detalhe do produto; vai junto no backup"] },
+    { "v": "1.0.11", "itens": ["Nome do produto sempre começa com letra maiúscula (cadastro, busca na internet, planilha e produtos já salvos)"] },
+    { "v": "1.0.10", "itens": ["Cadastro busca o código de barras na internet e preenche o nome sozinho (Open Food Facts e, com token, Cosmos da Bluesoft)"] },
+    { "v": "1.0.9", "itens": ["Visual novo: cabeçalho branco, saudação e cartões grandes coloridos", "Aviso de versão nova em uma barra embaixo da tela"] },
+    { "v": "1.0.8", "itens": ["Tela de Novidades com o que mudou e o que vem por aí"] },
+    { "v": "1.0.7", "itens": ["Botão de download na página de atualizações"] },
+    { "v": "1.0.6", "itens": ["Controle de validade por lote", "Aviso de vencidos e perto de vencer", "Vendas tiram primeiro o que vence antes", "Coluna de validade na planilha"] },
+    { "v": "1.0.5", "itens": ["Atualização automática pelo próprio app"] },
+    { "v": "1.0.4", "itens": ["Ícone com fundo preto em degradê", "Segurança reforçada (chave nova, backup validado)"] },
+    { "v": "1.0.3", "itens": ["Visual novo, com letras e botões maiores", "Leitor de código de barras consertado", "Ícone novo"] },
+    { "v": "1.0.2", "itens": ["Primeira versão: produtos, vendas, ajustes com motivo, importação e leitor de código de barras"] }
+  ]
+}
